@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "keylit-piano",
+  "displayName": "Keylit Piano",
+  "version": "1.0.0",
+  "description": "Piano practice partner: beginner exercises with notes, fingering and a plan that fit your keyboard and time, with links that open pieces in the Keylit Piano app.",
+  "author": { "name": "AIT (Keylit Piano)", "email": "support@ait-labs.kz", "url": "https://keylitpiano.com" },
+  "homepage": "https://keylitpiano.com",
+  "repository": "https://github.com/bkairoshev/keylit-ai",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://keylitpiano.com/privacy/",
+  "termsOfServiceUrl": "https://keylitpiano.com/terms/",
+  "keywords": ["piano", "keyboard", "music", "practice", "education"]
+}

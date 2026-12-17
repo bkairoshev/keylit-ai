@@ -1,0 +1,26 @@
+{
+  "name": "keylit-piano",
+  "version": "1.0.0",
+  "description": "Piano practice partner: beginner exercises with notes, fingering and a plan that fit your keyboard and time, with links that open pieces in the Keylit Piano app.",
+  "author": { "name": "AIT (Keylit Piano)", "email": "support@ait-labs.kz", "url": "https://keylitpiano.com" },
+  "homepage": "https://keylitpiano.com",
+  "repository": "https://github.com/bkairoshev/keylit-ai",
+  "license": "MIT",
+  "keywords": ["piano", "keyboard", "music", "practice", "education"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Keylit Piano",
+    "shortDescription": "Piano exercises that fit you",
+    "longDescription": "Ask for a piano or keyboard exercise that fits your keyboard size, level and the minutes you have. You get real notes with octave, rhythm and fingering, a short step-by-step practice plan and a clear goal for today, and easier or harder variations on request. When a piece from the Keylit Piano catalog fits, you also get a link that opens it in the free-to-download Keylit Piano app, where falling notes light the keys while the phone listens to your real piano.",
+    "developerName": "AIT (Keylit Piano)",
+    "category": "Education",
+    "capabilities": ["Writes beginner piano exercises with notes, rhythm and fingering", "Plans a timed practice session with a clear goal", "Opens matching pieces in the Keylit Piano app"],
+    "websiteURL": "https://keylitpiano.com",
+    "privacyPolicyURL": "https://keylitpiano.com/privacy/",
+    "termsOfServiceURL": "https://keylitpiano.com/terms/",
+    "defaultPrompt": ["I have a 61-key keyboard and 10 minutes. Give me a beginner exercise.", "Set up Für Elise in Keylit, right hand, half speed."],
+    "brandColor": "#223BBC",
+    "logo": "./assets/logo.png",
+    "composerIcon": "./assets/logo.png"
+  }
+}
